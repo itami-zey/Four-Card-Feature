@@ -1,0 +1,186 @@
+body {
+    font-size:15px;
+    font-family:"Poppins", sans-serif;
+    background-color:hsl(0, 0%, 100%);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:100vw;
+    margin:0;
+    box-sizing:border-box;
+    padding:20px;
+    overflow-x:hidden;
+}
+.blocks {
+    display:flex;
+    flex-direction:column;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+    width:90%;
+    height:100%;
+}
+span {
+    color:hsl(212, 6%, 44%);
+    font-weight:200;
+}
+h1 {
+    font-weight:600;
+    margin:auto 18px;
+}
+h2 {
+    font-weight:600;
+}
+.paragraph {
+    font-weight:400;
+    color:hsl(234, 12%, 34%);
+    margin:auto 18px;
+}
+.description {
+    color:hsl(213, 9%, 39%);
+    text-align:left;
+}
+h1, h2 {
+    color:hsl(234, 12%, 34%);
+    margin:5px 0;
+}
+.text-container {
+    text-align:center;
+    margin-top:20px;
+    display:inline-block;
+    gap:10px;
+}
+.supervisor {
+    display:flex;
+    flex-direction:column;
+    text-align:left;
+    border-top:4px solid hsl(180, 62%, 55%);
+    margin:10px;
+    box-shadow:0 20px 65px -30px hsl(212, 6%, 44%);
+    padding:20px 30px;
+    border-radius:8px;
+    justify-content:space-between;
+}
+.team-builder {
+    display:flex;
+    flex-direction:column;
+    text-align:left;
+    border-top:4px solid hsl(0, 78%, 62%);
+    margin:10px;
+    box-shadow:0 20px 65px -30px hsl(212, 6%, 44%);
+    padding:20px 30px;
+    border-radius:8px;
+    justify-content:space-between;
+}
+.karma {
+    display:flex;
+    flex-direction:column;
+    text-align:left;
+    border-top:4px solid hsl(34, 97%, 64%);
+    margin:10px;
+    box-shadow:0 20px 65px -30px hsl(212, 6%, 44%);
+    padding:20px 30px;
+    border-radius:8px;
+    justify-content:space-between;
+}
+.calculator {
+    display:flex;
+    flex-direction:column;
+    text-align:left;
+    border-top:4px solid hsl(212, 86%, 64%);
+    margin:10px;
+    box-shadow:0 20px 65px -30px hsl(212, 6%, 44%);
+    padding:20px 30px;
+    border-radius:8px;
+    justify-content:space-between;
+}
+img {
+    align-self:flex-end;
+    height:20%;
+    max-width:20%;
+    margin-bottom:15px;
+}
+.supervisor:hover {
+    cursor:pointer;
+    box-shadow:0 20px 65px -20px hsl(212, 6%, 44%);
+    transform:translateY(-10px);
+    transition:all 0.3s ease-in-out;
+}
+.team-builder:hover {
+    cursor:pointer;
+    box-shadow:0 20px 65px -20px hsl(212, 6%, 44%);
+    transform:translateY(-10px);
+    transition:all 0.3s ease-in-out;
+}
+.karma:hover {
+    cursor:pointer;
+    box-shadow:0 20px 65px -20px hsl(212, 6%, 44%);
+    transform:translateY(-10px);
+    transition:all 0.3s ease-in-out;
+}
+.calculator:hover {
+    cursor:pointer;
+    box-shadow:0 20px 65px -20px hsl(212, 6%, 44%);
+    transform:translateY(-10px);
+    transition:all 0.3s ease-in-out;
+}
+@media (min-width:768px) {
+    body {
+        flex-direction:row;
+        text-align:center;
+        justify-content:center;
+    }
+    .blocks {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr;
+        justify-items: center;
+        width: 100%;
+        max-width:1100px;
+        height:auto;
+        gap:20px;
+    }
+    .supervisor {
+        width:74%;
+        max-width:300px;
+        height:34%;
+        grid-row:1;
+        grid-column:1;
+        margin-top:38%;
+    }
+    .center-cards {
+        display: flex;
+        flex-direction: column;
+        gap:15px;
+        grid-row:1;
+        grid-column:2;
+        margin-top:20px;
+    }
+    .calculator {
+        width:74%;
+        max-width:300px;
+        height:34%;
+        grid-row:1;
+        grid-column:3;
+        margin-top:38%;
+    }
+    h2 {
+        margin-bottom:0;
+    }
+    .description {
+        margin-top:0;
+        font-weight:400;
+        font-size:15px;
+    }
+    img {
+        width:30%;
+        height:30%;
+    }
+    .paragraph {
+        margin-top:20px;
+        color:hsl(213, 9%, 39%);
+        text-align:center;
+        width:500px;
+    }
+}
